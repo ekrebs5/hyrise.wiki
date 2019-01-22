@@ -19,7 +19,7 @@ int main(int argc, char** argv) {
   opossum::TpchTableGenerator(scale_factor).generate_and_store();
 
   const QueryID query_id {static_cast<QueryID>(type_cast_variant<int>(query_input)-1)};
-  std::cout << "Starting execution of TPCH query " << query_id << ":" << std::endl;
+  std::cout << "Starting execution of TPCH query " << (query_id+1) << ":" << std::endl;
   const auto sql = opossum::TPCHQueryGenerator(false, scale_factor).build_query(query_id);
   std::cout << sql << std::endl;
   auto builder = SQLPipelineBuilder{sql}.dont_cleanup_temporaries();
@@ -27,7 +27,7 @@ int main(int argc, char** argv) {
 
   auto result = sql_pipeline->get_result_table();
 
-  std::cout << "Successfully executed TPCH query " << query_id << std::endl;
+  std::cout << "Successfully executed TPCH query " << (query_id+1) << std::endl;
 
   return 0;
 }
