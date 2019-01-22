@@ -1,3 +1,4 @@
+```
 #include <iostream>
 
 #include "tpch/tpch_table_generator.hpp"
@@ -30,3 +31,4 @@ int main(int argc, char** argv) {
 
   return 0;
 }
+```
