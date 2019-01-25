@@ -1,0 +1,1 @@
+`./cmake-build-release/hyriseBenchmarkTPCH --output aggregate_sort_v1.json --scale=1`
