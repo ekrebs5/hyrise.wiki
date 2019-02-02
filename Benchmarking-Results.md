@@ -39,4 +39,13 @@ Dictionary, Sortiert, Sort
 Execution info: [PARSE: 70 µs 803 ns, SQL TRANSLATE: 268 µs 765 ns, OPTIMIZE: 259 µs 478 ns, LQP TRANSLATE: 71 µs 208 ns, EXECUTE: 1 s 356 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
 
 Unencoded, Unsortiert, Hash
-Execution info: [PARSE: 104 µs 74 ns, SQL TRANSLATE: 211 µs 654 ns, OPTIMIZE: 252 µs 771 ns, LQP TRANSLATE: 235 µs 105 ns, EXECUTE: 3 s 33 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
+Execution info: [PARSE: 69 µs 830 ns, SQL TRANSLATE: 262 µs 263 ns, OPTIMIZE: 349 µs 248 ns, LQP TRANSLATE: 120 µs 300 ns, EXECUTE: 2 s 686 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
+
+Dictionary, Unsortiert, Hash
+Execution info: [PARSE: 36 µs 640 ns, SQL TRANSLATE: 209 µs 416 ns, OPTIMIZE: 191 µs 449 ns, LQP TRANSLATE: 66 µs 996 ns, EXECUTE: 2 s 490 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
+
+Unencoded, Sortiert, Hash
+Execution info: [PARSE: 84 µs 201 ns, SQL TRANSLATE: 190 µs 556 ns, OPTIMIZE: 227 µs 696 ns, LQP TRANSLATE: 205 µs 778 ns, EXECUTE: 2 s 829 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
+
+Dictionary, Sortiert, Hash
+Execution info: [PARSE: 60 µs 677 ns, SQL TRANSLATE: 241 µs 106 ns, OPTIMIZE: 357 µs 374 ns, LQP TRANSLATE: 122 µs 767 ns, EXECUTE: 2 s 552 ms (wall time) | QUERY PLAN CACHE HITS: 0/1 statement(s)]
