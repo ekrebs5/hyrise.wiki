@@ -1,9 +1,7 @@
-performed on TPCH-table "lineitem", with scale factor 1, using `AggregateSort` operator in microbenchmarks  
-always: exactly one aggregate: SUM(quantity)  
-
-strings added in the following order: linestatus, returnflag, commitdate  
-ints added in the following order: orderkey, partkey, suppkey  
-
+- performed on custom generated tables with 1/2/3 int/string column, according to the benchmark
+- always: exactly one aggregate: SUM(agg), where agg is a int column with random values ranging from 1 to 100
+- values for group by columns have the same random value range
+- this leads to up to 100, 10k, 1mio possible different group by groups
 
 ## AggregateSort
 ```
@@ -14,4 +12,12 @@ ints added in the following order: orderkey, partkey, suppkey
 2s	2 s 220 ms
 3s	3 s 964 ms
 ```
-**NOTE: I suspect those numbers to be misleading, as we might sort much more columns than required. Talk to Jan about that**
+## AggregateHash
+```
+1i	71 ms 213
+2i	180 ms 52 µs
+3i	918 ms 400 µs
+1s	100 ms 329 µs
+2s	221 ms 375 µs
+3s	1 s 135 ms
+```
