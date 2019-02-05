@@ -1,5 +1,5 @@
-- performed on custom generated tables with 1/2/3 int/string column, according to the benchmark
-- always: exactly one aggregate: SUM(agg), where agg is a int column with random values ranging from 1 to 10
+- performed in `hyriseConsole` on custom generated tables with 1/2/3 int/string column, depending on the respective benchmark
+- always exactly one aggregate: SUM(agg), where agg is a int column with random values ranging from 1 to 10
 - values for group by columns have the same random value range
 - this leads to up to 10, 100, 1000 possible different group by groups
 
